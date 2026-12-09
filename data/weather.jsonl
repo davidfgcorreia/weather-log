@@ -408,3 +408,4 @@
 {"ts":"2026-12-07T17:17:43.582Z","localTime":"2026-12-07T17:15","timezone":"Europe/Lisbon","location":"Lisbon, Portugal","temperatureC":15.4,"apparentC":13.8,"windKph":9.6,"weatherCode":0,"description":"Clear sky"}
 {"ts":"2026-12-08T05:43:14.071Z","localTime":"2026-12-08T05:30","timezone":"Europe/Lisbon","location":"Lisbon, Portugal","temperatureC":10.1,"apparentC":8.3,"windKph":6.4,"weatherCode":0,"description":"Clear sky"}
 {"ts":"2026-12-08T22:28:56.132Z","localTime":"2026-12-08T22:15","timezone":"Europe/Lisbon","location":"Lisbon, Portugal","temperatureC":10.3,"apparentC":9,"windKph":5.2,"weatherCode":0,"description":"Clear sky"}
+{"ts":"2026-12-09T07:45:09.766Z","localTime":"2026-12-09T07:45","timezone":"Europe/Lisbon","location":"Lisbon, Portugal","temperatureC":6.9,"apparentC":4.9,"windKph":4.4,"weatherCode":0,"description":"Clear sky"}

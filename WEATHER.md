@@ -1,12 +1,13 @@
 # Weather log
 
-**Lisbon, Portugal** — 14.9 °C, overcast, as of 2026-12-21 13:15 (Europe/Lisbon).
+**Lisbon, Portugal** — 15.8 °C, overcast, as of 2026-12-22 12:45 (Europe/Lisbon).
 
 Updated every six hours by [`weather.yml`](.github/workflows/weather.yml).
 Showing the last 48 readings; full history is in `data/weather.jsonl`.
 
 | Local time | Temperature | Feels like | Wind | Conditions |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 12:45 | 15.8 °C | 13.3 °C | 17.3 km/h | Overcast |
 | 2026-12-21 13:15 | 14.9 °C | 12.6 °C | 14.7 km/h | Overcast |
 | 2026-12-21 02:15 | 10.8 °C | 9.5 °C | 3.8 km/h | Partly cloudy |
 | 2026-12-20 20:30 | 11.6 °C | 10.3 °C | 4.2 km/h | Partly cloudy |
@@ -54,4 +55,3 @@ Showing the last 48 readings; full history is in `data/weather.jsonl`.
 | 2026-11-28 22:45 | 12.9 °C | 13.1 °C | 2.3 km/h | Overcast |
 | 2026-11-28 14:15 | 16.4 °C | 16.3 °C | 4.7 km/h | Overcast |
 | 2026-11-28 00:30 | 13.3 °C | 13.8 °C | 2.1 km/h | Partly cloudy |
-| 2026-11-27 15:15 | 17.5 °C | 17.0 °C | 11.1 km/h | Partly cloudy |
